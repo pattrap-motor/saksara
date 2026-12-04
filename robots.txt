@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saksara.vercel.app/sitemap.xml
+Sitemap: https://saksara.ciptanala.dev/sitemap.xml
